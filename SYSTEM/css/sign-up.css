@@ -1,0 +1,121 @@
+ /* Reset default margins and paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body background and positioning */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(/images/background\ of\ SYSTEM.png); /* Replace with actual image path */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+/* Main container for the signup form */
+.signup-container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+/* Logo styling */
+.logo img {
+    width: 201px;
+    height: 201px;
+    margin-top: -100px;
+}
+
+
+/* Headline styling */
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+/* Description styling */
+p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Form styling */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Label styling */
+label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    text-align: left;
+}
+
+/* Input field styling */
+input[type="text"],
+input[type="password"] {
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    width: 100%;
+}
+
+/* Styling for the two name fields */
+.name-fields {
+    display: flex;
+    gap: 10px;
+    margin-bottom: -10px;
+}
+
+.name-field {
+    flex: 1;
+}
+
+/* Sign-up button styling */
+button {
+    background-color: #312489;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #403393;
+}
+
+/* Sign-up and login links */
+a {
+    text-decoration: none;
+    color: #4C6F91;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Footer text styling */
+footer {
+    font-size: 12px;
+    color: #777;
+    margin-top: 20px;
+}
